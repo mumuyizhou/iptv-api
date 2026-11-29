@@ -1,5 +1,5 @@
-🕘️正在更新中，刷新获取最新结果,#genre#
-2026-11-30 04:10:42,http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+🕘️更新时间,#genre#
+2026-11-30 04:11:08,http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 
 📺央视频道,#genre#
 CCTV-1,http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -447,13 +447,16 @@ HGTV,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI
 卫生健康,http://198.204.228.26/live/wsjk.m3u8
 卫生健康,http://107.150.60.122/live/wsjk.m3u8
 文化精品,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-央视台球,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
-央视台球,http://173.208.212.130:8181/720p/ystq.m3u8
+央视台球,http://dassby.qqff.top:99/live/高尔夫网球/index.m3u8
+央视台球,http://107.150.60.122/live/ystq.m3u8
+央视台球,http://183.237.95.108:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
 
 🏆体育频道,#genre#
 睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989
 睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=BingCha
+劲爆体育,http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 劲爆体育,http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&amp;playlive=0&amp;authid=0
 五星体育,https://cdn.qd.je/163189/wxty
 五星体育,https://cdn.qd.je/163189.php?id=wxty
+高尔夫网球,http://107.150.60.122/live/gefwq.m3u8
 高尔夫网球,http://47.97.252.137:8088/daili/gefwq.m3u8?line=0

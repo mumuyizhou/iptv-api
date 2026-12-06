@@ -1,5 +1,5 @@
-🕘️正在更新中，刷新获取最新结果,#genre#
-2026-12-07 02:02:28,http://8.134.101.151/cctvnews.php?id=cctv1
+🕘️更新时间,#genre#
+2026-12-07 02:04:08,http://8.134.101.151/cctvnews.php?id=cctv1
 
 📺央视频道,#genre#
 CCTV-1,http://8.134.101.151/cctvnews.php?id=cctv1
@@ -398,27 +398,27 @@ CGTN俄语,https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LS
 凤凰资讯,http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
 凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
 凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
-凤凰香港,https://cdn.qd.je/163189/fhhk
-凤凰香港,http://r.jdshipin.com/yDoTN
-凤凰香港,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhhk
+凤凰香港,http://cdn5.163189.xyz/163189/fhhk
+凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+凤凰香港,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
 
 🗞️国际新闻,#genre#
 BBC News,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-CNN,https://jmp2.uk/stvp-CHBD800001D0
-CNN,https://jmp2.uk/stvp-ESBD190000137
-CNN,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-CNN,https://jmp2.uk/stvp-ATBD800001VA
 CNN,https://jmp2.uk/stvp-GBBD8000016N
+CNN,https://jmp2.uk/stvp-ATBD800001VA
+CNN,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+CNN,https://jmp2.uk/stvp-ESBD190000137
+CNN,https://jmp2.uk/stvp-CHBD800001D0
 Al Jazeera,https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 DW English,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-NHK World-Japan,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 NHK World-Japan,https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
-NHK World-Japan,https://freem3u.xyz/api/live/play.m3u8?vid=106
+NHK World-Japan,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 euronews,https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-Arirang TV,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+Arirang TV,https://freem3u.xyz/api/live/play.m3u8?vid=111
+Arirang TV,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 Bloomberg TV,https://bloomberg.com/media-manifest/streams/eu.m3u8
 
 🌍纪录频道,#genre#
@@ -428,17 +428,14 @@ Discovery,http://102.129.186.182:81/discovery/index.m3u8
 Discovery,http://88.212.7.14/live/discovery_hungary/index.m3u8
 Discovery,http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 Discovery Science,https://drk6xq0vhn.gpcdn.net/live/discovery_science_abr/index.m3u8
-History,http://88.212.7.14/live/history_hun/index.m3u8
 History,http://88.212.15.50/live/test_history/playlist.m3u8
-Love Nature,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+History,http://88.212.7.14/live/history_hun/index.m3u8
 Love Nature,https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
 ⚽体育频道,#genre#
 
 🎬电影剧集,#genre#
 HBO,http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
-HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
-HBO,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 AXN,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4238619703
 Paramount Network,http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 BBC Drama,https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist.m3u8
@@ -447,13 +444,14 @@ BBC Drama,https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/pla
 Cartoon Network,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
 🍳生活美食,#genre#
-Food Network,http://88.212.7.14/live/fn_hungary/index.m3u8
 Food Network,http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
+Food Network,http://88.212.7.14/live/fn_hungary/index.m3u8
 Food Network,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 Fashion TV,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
-HGTV,http://88.212.7.14/live/hgtv_hun/index.m3u8
 HGTV,http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
-HGTV,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
+HGTV,https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
+HGTV,http://88.212.7.14/live/hgtv_hun/index.m3u8
+HGTV,http://46.244.99.71:8181/stream/18/index.m3u8
 
 🎵音乐频道,#genre#
 MTV Live,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
@@ -461,27 +459,28 @@ MTV Live,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 🔞成人频道,#genre#
 
 🎬央视付费频道,#genre#
-第一剧场,https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+第一剧场,http://110.72.84.47:808/hls/61/index.m3u8
 第一剧场,https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-第一剧场,http://192.151.150.154/live/dyjc.m3u8
-第一剧场,http://204.12.221.218:8181/3m1080p/dyjc.m3u8
-第一剧场,http://173.208.212.130:8181/720p/dyjc.m3u8
-风云剧场,https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-风云剧场,http://47.97.252.137:8088/daili/fyjc.m3u8?line=0
-风云剧场,http://107.150.60.122/live/fyjc.m3u8
+风云剧场,http://173.208.212.130:8181/720p/fyjc.m3u8
 风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+风云音乐,http://198.204.228.26/live/fyyy.m3u8
 风云足球,http://120.238.84.45:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
+风云足球,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+风云足球,http://173.208.212.130:8181/720p/fyzq.m3u8
 怀旧剧场,https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+怀旧剧场,http://173.208.212.130:8181/720p/hjjc.m3u8
 怀旧剧场,http://107.150.60.122/live/hjjc.m3u8
 女性时尚,http://107.150.60.122/live/nxss.m3u8
-女性时尚,http://47.97.252.137:8088/daili/nxss.m3u8?line=0
 世界地理,http://107.150.60.122/live/sjdl.m3u8
-卫生健康,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wsjk
+卫生健康,http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
+卫生健康,http://192.151.150.154/live/wsjk.m3u8
 文化精品,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 🏆体育频道,#genre#
-睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989
 睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=BingCha
+睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989
 劲爆体育,http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 五星体育,https://cdn.qd.je/163189.php?id=wxty
+五星体育,https://cdn.qd.je/163189/wxty
+高尔夫网球,http://47.97.252.137:8088/daili/gefwq.m3u8?line=0

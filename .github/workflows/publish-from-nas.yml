@@ -1,0 +1,45 @@
+name: Publish playlist from NAS
+
+# 由 NAS 上的 iptv-push 容器推送 result 文件触发，把播放列表发布到 GitHub Pages。
+# 注意：不要手动运行仓库自带的 main.yml，它会把站点覆盖成上游生成的结果。
+on:
+  push:
+    branches: [master]
+    paths:
+      - result.txt
+      - result.m3u
+      - ipv4.txt
+      - ipv4.m3u
+      - epg.gz
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-from-nas
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage site files
+        run: |
+          mkdir -p _site
+          for f in result.txt result.m3u ipv4.txt ipv4.m3u epg.gz; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
+          ls -l _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

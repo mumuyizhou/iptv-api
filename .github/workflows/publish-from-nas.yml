@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Stage site files
@@ -42,4 +42,8 @@ jobs:
         with:
           path: _site
       - id: deployment
+        uses: actions/deploy-pages@v4
+      # Pages 偶发 "Deployment failed, try again later"，失败后隔一会儿自动补一次
+      - id: deployment_retry
+        if: failure()
         uses: actions/deploy-pages@v4

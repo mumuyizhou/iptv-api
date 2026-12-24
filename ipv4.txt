@@ -1,5 +1,5 @@
-🕘️正在更新中，刷新获取最新结果,#genre#
-2026-12-25 02:18:00,http://8.134.101.151/cctvnews.php?id=cctv1
+🕘️更新时间,#genre#
+2026-12-25 02:19:06,http://8.134.101.151/cctvnews.php?id=cctv1
 
 📺央视频道,#genre#
 CCTV-1,http://8.134.101.151/cctvnews.php?id=cctv1
@@ -378,23 +378,21 @@ MTV Live,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 风云剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
 风云音乐,http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
 风云音乐,http://112.92.129.96:9898/hls/112/index.m3u8
+风云音乐,http://330459.xyz:8188/rtp/225.1.2.176:5002
 风云足球,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 怀旧剧场,http://221.7.49.226:50085/tsfile/live/0017_6.m3u8?key=txiptv&playlive=1&authid=0
-怀旧剧场,https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-怀旧剧场,http://120.238.84.45:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
-女性时尚,http://198.204.228.26/live/nxss.m3u8
+女性时尚,http://47.97.252.137:8088/daili/nxss.m3u8?line=0
 世界地理,http://192.151.150.154/live/sjdl.m3u8
-卫生健康,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wsjk
-文化精品,http://180.154.73.87:58888/rtp/233.18.204.186:5140
+卫生健康,http://47.97.252.137:8088/daili/wsjk.m3u8?line=0
+文化精品,http://47.97.252.137:8088/daili/ysjp.m3u8?line=0
 央视台球,http://112.92.129.96:9898/hls/117/index.m3u8
+央视台球,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 
 🏆体育频道,#genre#
-睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989
 睛彩篮球,http://36.155.98.21/gslbserv.itv.cmvideo.cn:80/3000000020000011529/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=001C366F865C602F58587E8BE8616930
-睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=BingCha
-劲爆体育,http://112.92.129.96:9898/hls/139/index.m3u8
 劲爆体育,http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
+劲爆体育,http://112.92.129.96:9898/hls/139/index.m3u8
+劲爆体育,http://120.238.84.45:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
 五星体育,https://cdn.qd.je/163189/wxty
 五星体育,http://180.154.73.187:58888/rtp/233.18.204.58:5140
-五星体育,http://180.154.73.87:58888/rtp/233.18.204.58:5140
 高尔夫网球,http://111.167.225.240:4022/rtp/225.1.2.169:5002

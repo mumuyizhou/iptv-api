@@ -1,5 +1,5 @@
-🕘️正在更新中，刷新获取最新结果,#genre#
-2027-01-02 05:17:38,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33
+🕘️更新时间,#genre#
+2027-01-02 05:18:56,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33
@@ -417,14 +417,12 @@ Cartoon Network,http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
 
 🍳生活美食,#genre#
 Food Network,http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
-Food Network,http://88.212.7.14/live/fn_hungary/index.m3u8
 Food Network,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
-Food Network,http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+Food Network,http://88.212.7.14/live/fn_hungary/index.m3u8
 Fashion TV,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 HGTV,http://88.212.7.14/live/hgtv_hun/index.m3u8
-HGTV,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 HGTV,http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
-HGTV,http://46.244.99.71:8181/stream/18/index.m3u8
+HGTV,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 
 🎵音乐频道,#genre#
 MTV Live,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
@@ -439,21 +437,25 @@ MTV Live,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 风云足球,http://204.12.221.218:8181/3m1080p/fyzq.m3u8
 风云足球,http://107.150.60.122/live/fyzq.m3u8
 怀旧剧场,https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+怀旧剧场,http://117.8.142.28:8834/rtp/225.1.2.173:5002
 女性时尚,http://198.204.228.26/live/nxss.m3u8
 女性时尚,http://192.151.150.154/live/nxss.m3u8
 世界地理,http://198.204.228.26/live/sjdl.m3u8
 卫生健康,http://198.204.228.26/live/wsjk.m3u8
 卫生健康,http://47.97.252.137:8088/daili/wsjk.m3u8?line=0
 文化精品,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-央视台球,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
-央视台球,http://198.204.228.26/live/ystq.m3u8
+文化精品,http://47.97.252.137:8088/daili/ysjp.m3u8?line=0
+央视台球,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 央视台球,http://47.97.252.137:8088/daili/ystq.m3u8?line=0
+央视台球,http://204.12.221.218:8181/3m1080p/ystq.m3u8
 
 🏆体育频道,#genre#
-睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=BingCha
 睛彩篮球,http://36.155.98.21/gslbserv.itv.cmvideo.cn:80/3000000020000011529/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=001C366F865C602F58587E8BE8616930
+睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=BingCha
 睛彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989
-劲爆体育,http://198.204.228.26/live/jbtyhd.m3u8
+劲爆体育,http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 劲爆体育,http://112.92.129.96:9898/hls/139/index.m3u8
-五星体育,http://180.154.73.187:58888/rtp/233.18.204.58:5140
+劲爆体育,http://192.151.150.154/live/jbtyhd.m3u8
+五星体育,https://cdn.qd.je/163189/wxty
 高尔夫网球,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+高尔夫网球,http://117.9.44.54:8188/rtp/225.1.2.169:5002
